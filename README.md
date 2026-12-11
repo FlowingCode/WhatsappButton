@@ -1,6 +1,6 @@
 [![Published on Vaadin Directory](https://img.shields.io/badge/Vaadin%20Directory-published-00b4f0.svg)](https://vaadin.com/directory/component/whatsapp-button-add-on)
 [![Stars on vaadin.com/directory](https://img.shields.io/vaadin-directory/star/whatsapp-button-add-on.svg)](https://vaadin.com/directory/component/whatsapp-button-add-on)
-[![Build Status](https://jenkins.flowingcode.com/job/WhatsappButton-addon/badge/icon)](https://jenkins.flowingcode.com/job/WhatsappButton-addon)
+[![Build Status](https://github.com/FlowingCode/WhatsappButton/actions/workflows/snapshot.yml/badge.svg)](https://github.com/FlowingCode/WhatsappButton/actions/workflows/snapshot.yml)
 [![Vaadin Directory](https://img.shields.io/vaadin-directory/v/whatsapp-button-add-on)](https://vaadin.com/directory/component/whatsapp-button-add-on)
 [![Javadoc](https://img.shields.io/badge/javadoc-00b4f0)](https://javadoc.flowingcode.com/artifact/org.vaadin.addons.flowingcode/whatsapp-button-addon)
 
@@ -47,7 +47,7 @@ Add the following dependencies in your pom.xml file:
 </repository>
 ```
 
-For SNAPSHOT versions see [here](https://maven.flowingcode.com/snapshots/).
+SNAPSHOT versions are published to [GitHub Packages](https://github.com/FlowingCode/WhatsappButton/packages) (`https://maven.pkg.github.com/FlowingCode/WhatsappButton`), which requires authenticating with a GitHub token that has the `read:packages` scope.
 
 ## Building and running demo
 
